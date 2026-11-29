@@ -20,10 +20,10 @@
                     "language": "TypeScript",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-27T07:50:40Z",
-                    "open_issues": 124,
+                    "open_issues": 117,
                     "owner": "MemTensor",
                     "repo": "MemOS",
-                    "stars": 12529,
+                    "stars": 12538,
                     "topics": [
                       "agent",
                       "agentic-ai",
@@ -60,11 +60,11 @@
                     "id": 1128123594,
                     "language": "Python",
                     "license": "AGPL-3.0",
-                    "last_commit": "2026-11-28T16:56:48Z",
-                    "open_issues": 1760,
+                    "last_commit": "2026-11-29T14:14:28Z",
+                    "open_issues": 1771,
                     "owner": "volcengine",
                     "repo": "OpenViking",
-                    "stars": 42973,
+                    "stars": 43011,
                     "topics": [
                       "agent-context",
                       "agent-memory",
@@ -93,11 +93,11 @@
                     "id": 1024554267,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-11-28T18:04:09Z",
-                    "open_issues": 55044,
+                    "last_commit": "2026-11-29T18:43:56Z",
+                    "open_issues": 54569,
                     "owner": "NousResearch",
                     "repo": "hermes-agent",
-                    "stars": 266727,
+                    "stars": 266972,
                     "topics": [
                       "ai",
                       "ai-agent",
@@ -132,7 +132,7 @@
                     "open_issues": 24,
                     "owner": "aiming-lab",
                     "repo": "AutoResearchClaw",
-                    "stars": 14965,
+                    "stars": 15004,
                     "topics": [
                       "autonomous-research",
                       "citation-verification",
@@ -227,7 +227,7 @@
                     "open_issues": 77,
                     "owner": "Gen-Verse",
                     "repo": "OpenClaw-RL",
-                    "stars": 5753,
+                    "stars": 5752,
                     "topics": [
                       "async",
                       "coding",
@@ -262,7 +262,7 @@
                     "open_issues": 18,
                     "owner": "aiming-lab",
                     "repo": "MetaClaw",
-                    "stars": 3474,
+                    "stars": 3475,
                     "topics": [
                       "agent",
                       "ai-agent",
@@ -329,7 +329,7 @@
                     "open_issues": 37,
                     "owner": "AMAP-ML",
                     "repo": "SkillClaw",
-                    "stars": 2776,
+                    "stars": 2779,
                     "topics": [
                       "agent",
                       "agentic-ai",
@@ -487,11 +487,11 @@
                     "id": 1179034062,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-11-28T11:41:16Z",
+                    "last_commit": "2026-11-29T11:53:20Z",
                     "open_issues": 12,
                     "owner": "claw-eval",
                     "repo": "claw-eval",
-                    "stars": 954,
+                    "stars": 958,
                     "topics": [
                       "agent",
                       "harness",
@@ -717,11 +717,11 @@
                     "id": 1146738089,
                     "language": "TypeScript",
                     "license": "MIT",
-                    "last_commit": "2026-11-28T12:25:58Z",
-                    "open_issues": 1067,
+                    "last_commit": "2026-11-29T18:23:33Z",
+                    "open_issues": 1071,
                     "owner": "nanocoai",
                     "repo": "nanoclaw",
-                    "stars": 31173,
+                    "stars": 31186,
                     "topics": [
                       "ai-agents",
                       "ai-assistant",
@@ -750,10 +750,10 @@
                     "language": "Go",
                     "license": "MIT",
                     "last_commit": "2026-11-26T17:15:31Z",
-                    "open_issues": 25,
+                    "open_issues": 29,
                     "owner": "sipeed",
                     "repo": "picoclaw",
-                    "stars": 30174,
+                    "stars": 30181,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T21:15:03.075Z"
@@ -771,10 +771,10 @@
                     "language": "Python",
                     "license": "MIT",
                     "last_commit": "2026-09-28T02:33:22Z",
-                    "open_issues": 15,
+                    "open_issues": 16,
                     "owner": "cft0808",
                     "repo": "edict",
-                    "stars": 17137,
+                    "stars": 17135,
                     "topics": [
                       "ai-agents",
                       "ai-orchestration",
@@ -1041,7 +1041,7 @@
                     "open_issues": 24,
                     "owner": "aiming-lab",
                     "repo": "AutoResearchClaw",
-                    "stars": 14965,
+                    "stars": 15004,
                     "topics": [
                       "autonomous-research",
                       "citation-verification",
@@ -1116,7 +1116,7 @@
                     "open_issues": 96,
                     "owner": "DenchHQ",
                     "repo": "DenchClaw",
-                    "stars": 1658,
+                    "stars": 1659,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T21:15:03.075Z"
@@ -1193,11 +1193,11 @@
                 "id": 1103012935,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T18:28:10Z",
-                "open_issues": 9439,
+                "last_commit": "2026-11-29T18:51:39Z",
+                "open_issues": 9587,
                 "owner": "openclaw",
                 "repo": "openclaw",
-                "stars": 395368,
+                "stars": 395432,
                 "topics": [
                   "ai",
                   "assistant",
@@ -1282,7 +1282,7 @@
                 "open_issues": 24,
                 "owner": "aiming-lab",
                 "repo": "AutoResearchClaw",
-                "stars": 14965,
+                "stars": 15004,
                 "topics": [
                   "autonomous-research",
                   "citation-verification",
@@ -1512,7 +1512,7 @@
                 "open_issues": 26,
                 "owner": "pinchbench",
                 "repo": "skill",
-                "stars": 1387,
+                "stars": 1388,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:15:03.075Z"
@@ -1540,7 +1540,7 @@
                 "open_issues": 31,
                 "owner": "BytePioneer-AI",
                 "repo": "openclaw-china",
-                "stars": 3945,
+                "stars": 3944,
                 "topics": [
                   "openclaw",
                   "openclaw-china",
@@ -1575,7 +1575,7 @@
                 "open_issues": 0,
                 "owner": "Anil-matcha",
                 "repo": "Uncensored-AI-API",
-                "stars": 1491,
+                "stars": 1492,
                 "topics": [
                   "abliterated-models",
                   "ai-gateway",
@@ -1617,7 +1617,7 @@
                 "open_issues": 53,
                 "owner": "mergisi",
                 "repo": "awesome-openclaw-agents",
-                "stars": 4085,
+                "stars": 4094,
                 "topics": [
                   "ai-agent-templates",
                   "ai-agents",
@@ -1655,11 +1655,11 @@
                 "id": 1141704318,
                 "language": null,
                 "license": "MIT",
-                "last_commit": "2026-11-18T14:56:54Z",
-                "open_issues": 20,
+                "last_commit": "2026-11-29T11:41:24Z",
+                "open_issues": 0,
                 "owner": "VoltAgent",
                 "repo": "awesome-openclaw-skills",
-                "stars": 54026,
+                "stars": 54044,
                 "topics": [
                   "agent-skills",
                   "awesome",
@@ -1749,7 +1749,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T18:28:35.231Z",
+    "last_updated": "2026-11-29T18:51:45.023Z",
     "original_repository_info": {
       "archived": false,
       "description": "🦞 Research-oriented collection of papers, analyses & resources on the OpenClaw ecosystem",
